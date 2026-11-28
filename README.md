@@ -2,7 +2,7 @@
 
 Clinic management for clinics, dental centres and physiotherapy centres: appointments, patient files, visits, billing and reminders.
 
-**Live demo:** https://cliniccare-seven.vercel.app (API on Render free tier, first request can take 30-60 s to wake up)
+**Live demo:** https://cliniccare-seven.vercel.app (demo data; runs on an in-browser mock of the API, see "Live demo note" below)
 **Stack:** Next.js 15 (App Router, TypeScript), ASP.NET Core 8 Web API, EF Core, PostgreSQL (SQLite for local dev), JWT auth.
 
 ![Dashboard](docs/screenshots/02-dashboard.png)
