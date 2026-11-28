@@ -2,7 +2,7 @@
 
 Clinic management for clinics, dental centres and physiotherapy centres: appointments, patient files, visits, billing and reminders.
 
-**Live demo:** https://cliniccare-web.vercel.app (API on Render free tier, first request can take 30-60 s to wake up)
+**Live demo:** https://cliniccare-seven.vercel.app (API on Render free tier, first request can take 30-60 s to wake up)
 **Stack:** Next.js 15 (App Router, TypeScript), ASP.NET Core 8 Web API, EF Core, PostgreSQL (SQLite for local dev), JWT auth.
 
 ![Dashboard](docs/screenshots/02-dashboard.png)
@@ -36,3 +36,8 @@ Demo with seeded fake patients. Times are stored and shown in UTC (no clinic tim
 | Appointments | Booking | Doctor visit | Billing |
 |---|---|---|---|
 | ![](docs/screenshots/03-appointments.png) | ![](docs/screenshots/04-book.png) | ![](docs/screenshots/10-visit.png) | ![](docs/screenshots/06-billing.png) |
+
+
+## Live demo note
+
+The hosted demo has no server: `web/lib/mock.ts` is a TypeScript port of the API rules in `backend/`, seeded with demo data and kept in `sessionStorage` (it resets when the tab closes). Free hosting for .NET containers was not available without a card, so the real ASP.NET Core backend runs locally (`dotnet run`, or `docker build backend/ClinicCare.Api`) and is covered by its smoke script. The mock is a separate implementation and is not tested by that script. Logins: admin@, reception@, doctor@cliniccare.demo, password Demo@12345. Reminders are simulated (no SMS gateway).

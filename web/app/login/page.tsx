@@ -17,7 +17,7 @@ export default function Login() {
       <div className="logo" style={{ color: 'var(--ink)' }}><span className="mark">CC</span> ClinicCare</div>
       <form className="card pad stack" onSubmit={submit}>
         <h2 style={{ margin: 0 }}>Staff sign in</h2>
-        <p className="muted small" style={{ margin: 0 }}>Demo accounts, password <b>Demo@12345</b></p>
+        <p className="muted small" style={{ margin: 0 }}>Demo accounts, password <b>Demo@12345</b>. Live demo with demo data: runs on an in-browser mock of the API, resets when the tab closes.</p>
         <div className="field"><label>Email</label><input className="input" value={email} onChange={e => setEmail(e.target.value)} /></div>
         <div className="field"><label>Password</label><input className="input" type="password" value={password} onChange={e => setPassword(e.target.value)} /></div>
         {err && <div className="error">{err}</div>}
