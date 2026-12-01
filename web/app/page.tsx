@@ -1,7 +1,9 @@
 import Link from 'next/link';
+import SceneClient from '../components/SceneClient';
 export default function Home() {
   return (
     <main className="hero">
+      <SceneClient kind="clinic" accent="#0d9488" shift />
       <div className="hero-in">
         <div className="logo"><span className="mark">CC</span> ClinicCare</div>
         <h1>Appointments, patient files and billing for your clinic.</h1>
