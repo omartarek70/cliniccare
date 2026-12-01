@@ -172,7 +172,7 @@ export default function Scene3D({ kind, accent, shift = false }: { kind: Kind; a
     const anim: Array<(t: number) => void> = [];
     const model = build(kind, accent, anim);
     const pivot = new THREE.Group(); pivot.add(model); scene.add(pivot);
-    const applyShift = () => { pivot.position.x = shift && el!.clientWidth / el!.clientHeight > 1.1 ? 2.4 : 0; };
+    const applyShift = () => { const w = shift && el!.clientWidth / el!.clientHeight > 1.1; pivot.position.x = w ? 3.8 : 0; pivot.scale.setScalar(w ? 0.7 : 1); el!.style.opacity = shift && el!.clientWidth < 1300 ? '0.45' : '1'; };
     const mouse = { x: 0, y: 0 };
     const onMove = (e: PointerEvent) => { mouse.x = (e.clientX / innerWidth) * 2 - 1; mouse.y = (e.clientY / innerHeight) * 2 - 1; };
     addEventListener('pointermove', onMove);
